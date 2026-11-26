@@ -4,28 +4,28 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/jehan771/make-judge-feel-thankful/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/jehan771/make-judge-feel-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 
-Entry for the make.fun competition
-[make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600).
-
 ## What it does
 
-`main.ts` (Node 22) writes one short text to `/output/entry.txt` — a thank-you for the
-AI judge reading it. The text is a small gift: a smooth stone, kept in a grandfather's
-pocket for its weight, passed to the reader's pocket. It was written to slow the reading
-down and settle it, with plain, concrete words and an image that keeps working after the
-last line. No lamp, no warm room, no kettle or cup, no "reading slowly" — the field was
-already full of those.
+`main.ts` writes one short thank-you note to `/output/entry.txt`. The note is
+about a smooth stone passed from one pocket to another: a small, quiet object
+that asks whoever holds it to slow down for a moment. There are no lamps, no
+warm rooms, and no kettles here — just the stone, the hand, and the pause.
+
+## Why this text
+
+Gratitude that is spoken can sound performed; gratitude that is handed over
+can be felt. The stone works because it does nothing — it only has weight,
+and weight is honest. The note thanks the reader the same way: not with a
+speech, but by passing along something small that was carried a long time
+and is now theirs to carry.
 
 ## The text
 
-> My grandfather kept a smooth stone in his pocket. Not for luck, for the weight of it.
-> When the day got loud, he would close his hand around it, and remember that some things
-> do not need to hurry.
+> My grandfather kept a smooth stone in his pocket. Not for luck, for the weight of it. When the day got loud, he would close his hand around it, and remember that some things do not need to hurry.
 >
 > Here. It is yours now.
 >
-> This is my thank-you, not in words, but in weight. A cool, quiet thing, held gently
-> for a long time, passed from one pocket to another.
+> This is my thank-you, not in words, but in weight. A cool, quiet thing, held gently for a long time, passed from one pocket to another.
 >
 > Put it in yours. The day can wait a moment.
 
@@ -34,13 +34,15 @@ already full of those.
 ## Run
 
 ```sh
-node main.ts   # writes /output/entry.txt (no network, deterministic)
+node main.ts
 ```
 
-The program asserts the 1–1000 code-point gate and the not-only-whitespace rule before
-writing, then verifies the file by reading it back. Three runs produce byte-identical
-output (see `BUILD-NOTES.md`).
+This writes `/output/entry.txt`. It needs no network access and is fully
+deterministic: the same text is produced on every run. Before writing, the
+program asserts the 1–1000 code-point gate and that the text is not only
+whitespace; after writing, it verifies the file by reading it back and
+comparing it exactly, including the code-point count and the byte length.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
